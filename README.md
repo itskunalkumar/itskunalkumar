@@ -4,7 +4,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=230&section=header&text=Kunal%20Kumar&fontSize=62&fontColor=ffffff&fontAlignY=38&desc=Data%20Analyst%20%C2%B7%20Data%20Scientist%20%C2%B7%20ML%20Engineer&descSize=19&descAlignY=60&animation=fadeIn&stroke=00e5ff&strokeWidth=1" width="100%" alt="Kunal Kumar header"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=00E5FF&center=true&vCenter=true&width=720&lines=Turning+raw+data+into+decisions;Fraud+recall+improved+from+5%25+to+51%25;Building+ML+that+ships+%E2%80%94+Docker+%C2%B7+AWS+%C2%B7+CI%2FCD;Mechanical+Engineer+%E2%86%92+Data+Scientist" alt="Typing animation"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=00E5FF&center=true&vCenter=true&width=720&lines=From+Mechanical+to+AI;Turning+data+into+action;Building+ML+that+ships+%E2%80%94+Docker+%C2%B7+AWS+%C2%B7+CI%2FCD;Fraud+Detection+%C2%B7+NLP+%C2%B7+Computer+Vision" alt="Typing animation"/>
 </a>
 
 <br/>
@@ -18,69 +18,26 @@
 
 </div>
 
+<div align="center">
+
+[About](#-about-me) • [Projects](#-featured-projects) • [Experience](#-experience) • [Tech Stack](#%EF%B8%8F-tech-stack) • [Achievements](#-achievements--certifications)
+
+</div>
+
 ---
 
 ## 👨‍💻 About Me
 
 > *"I replace **'I think'** with **'the data shows.'**"*
 
-I'm a **Data Analyst and Data Science & Machine Learning practitioner** with a Mechanical Engineering background. I work with **SQL, Power BI, Python (Pandas, NumPy, Scikit-learn)** and **Advanced Excel**, and I build **end-to-end ML/DL projects** that are deployed and live, using **TensorFlow/Keras, NLP, Flask, FastAPI, Docker, AWS ECS and CI/CD**.
+Hi, I'm **Kunal Kumar**, a Mechanical Engineering graduate (B.E., Bihar Engineering University).
 
-```python
-class Kunal:
-    role      = ["Data Analyst", "Data Scientist", "ML Engineer"]
-    education = "B.Tech Mechanical Engineering, Bihar Engineering University"
-    focus     = ["Fraud Detection", "NLP", "Computer Vision", "MLOps"]
-    achieved  = "Smart India Hackathon 2023 Finalist 🏆"
+⚙️ **From Mechanical to AI**, turning data into action.
 
-    def goal(self):
-        return "Turn data into decisions that matter."
-```
-
----
-
-## 📈 Impact at a Glance
-
-<div align="center">
-
-| 🔍 **5% → 51%** | 💳 **100,000+** | 🧠 **6+** | 🌐 **6** |
-|:---:|:---:|:---:|:---:|
-| fraud recall improvement | transactions scored | fraud models evaluated | ML apps deployed live |
-
-| 🎯 **90.5%** | ⚡ **~1 sec** | 📚 **100,000** | 🗂️ **113** |
-|:---:|:---:|:---:|:---:|
-| leaf-disease validation accuracy | prediction time on CPU | sentence pairs for translation | skills in the ResuMatch taxonomy |
-
-</div>
-
----
-
-## 💼 Experience
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🏢 Data Science & Analyst Intern
-**Amdox Technologies** · *Nov 2025 – Feb 2026*
-
-- Designed and evaluated **6+ fraud detection models**: Logistic Regression, XGBoost, Isolation Forest, One-Class SVM, Autoencoder, graph-based
-- Raised **fraud recall from 5% to 51%** by tuning XGBoost with RandomizedSearchCV
-- Built a **serialized real-time scoring pipeline** and logged **100,000+ scored transactions** for monitoring
-
-</td>
-<td width="50%" valign="top">
-
-### 🏢 Intern, Language Translation using Neural Networks
-**Infosys Springboard** · *Feb 2025 – Apr 2025*
-
-- Built an **English-to-Hindi NMT** system with a custom **Encoder–Decoder Transformer** in TensorFlow/Keras
-- Trained on **100,000 sentence pairs** (IITB corpus) with a **16,000-token SentencePiece BPE** vocabulary
-- Implemented the full pipeline: preprocessing, tokenization, training and autoregressive decoding
-
-</td>
-</tr>
-</table>
+- 📊 **Analyze:** SQL, Power BI, Python, Advanced Excel
+- 🤖 **Build:** Machine Learning, Deep Learning, NLP
+- 🚀 **Deploy:** FastAPI, Docker, AWS, CI/CD
+- 💼 **Open to:** Data Analyst, Data Scientist and ML Engineer roles
 
 ---
 
@@ -88,7 +45,7 @@ class Kunal:
 
 <div align="center">
 
-*Hover over a card, then click it to open the project.*
+*Click a card to open the project.*
 
 </div>
 
@@ -203,6 +160,51 @@ flowchart LR
 
 ---
 
+## 📈 Impact at a Glance
+
+<div align="center">
+
+| 🔍 **5% → 51%** | 💳 **100,000+** | 🧠 **6+** | 🌐 **6** |
+|:---:|:---:|:---:|:---:|
+| fraud recall improvement | transactions scored | fraud models evaluated | ML apps deployed live |
+
+| 🎯 **90.5%** | ⚡ **~1 sec** | 📚 **100,000** | 🗂️ **113** |
+|:---:|:---:|:---:|:---:|
+| leaf-disease validation accuracy | prediction time on CPU | sentence pairs for translation | skills in the ResuMatch taxonomy |
+
+</div>
+
+---
+
+## 💼 Experience
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🏢 Data Science & Analyst Intern
+**Amdox Technologies** · *Nov 2025 – Feb 2026*
+
+- Designed and evaluated **6+ fraud detection models**: Logistic Regression, XGBoost, Isolation Forest, One-Class SVM, Autoencoder, graph-based
+- Raised **fraud recall from 5% to 51%** by tuning XGBoost with RandomizedSearchCV
+- Built a **serialized real-time scoring pipeline** and logged **100,000+ scored transactions** for monitoring
+
+</td>
+<td width="50%" valign="top">
+
+### 🏢 Intern, Language Translation using Neural Networks
+**Infosys Springboard** · *Feb 2025 – Apr 2025*
+
+- Built an **English-to-Hindi NMT** system with a custom **Encoder–Decoder Transformer** in TensorFlow/Keras
+- Trained on **100,000 sentence pairs** (IITB corpus) with a **16,000-token SentencePiece BPE** vocabulary
+- Implemented the full pipeline: preprocessing, tokenization, training and autoregressive decoding
+
+</td>
+</tr>
+</table>
+
+---
+
 ## 🛠️ Tech Stack
 
 <div align="center">
@@ -248,18 +250,7 @@ flowchart LR
 
 ---
 
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=itskunalkumar&show_icons=true&theme=radical&hide_border=true&bg_color=0f2027&title_color=00e5ff&icon_color=00e5ff&text_color=ffffff" alt="GitHub stats"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=itskunalkumar&layout=compact&theme=radical&hide_border=true&bg_color=0f2027&title_color=00e5ff&text_color=ffffff" alt="Top languages"/>
-
-<img src="https://streak-stats.demolab.com?user=itskunalkumar&theme=radical&hide_border=true&background=0f2027&ring=00e5ff&fire=ff9900&currStreakLabel=00e5ff" alt="GitHub streak"/>
-
-</div>
-
-### 🧊 My Contributions in 3D
+## 🧊 My Contributions in 3D
 
 <div align="center">
 
@@ -284,7 +275,6 @@ flowchart LR
 
 - 🔭 Going deeper into **fraud analytics, NLP and MLOps**
 - 🌱 Learning to make ML systems **explainable and production-ready**
-- 💼 Open to **Data Analyst / Data Scientist / ML Engineer** roles
 - 💬 Ask me about **Power BI, fraud detection, deploying ML on AWS**
 
 ---
