@@ -30,7 +30,7 @@
 
 > *"I replace **'I think'** with **'the data shows.'**"*
 
-Hi, I'm **Kunal Kumar**, a Mechanical Engineering graduate (B.E., Bihar Engineering University).
+Hi, I'm **Kunal Kumar**, a Mechanical Engineering graduate (B.Tech, Bihar Engineering University).
 
 ⚙️ **From Mechanical to AI**, turning data into action.
 
